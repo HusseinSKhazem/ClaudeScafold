@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Claude Code personal/machine-local settings (not part of the scaffold)
+.claude/settings.local.json

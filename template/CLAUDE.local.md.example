@@ -1,0 +1,4 @@
+# Personal overrides (gitignored — copy to CLAUDE.local.md)
+- My shell: {{zsh/pwsh}}; OS: {{...}}
+- Prefer answers in {{English}}; terse.
+- Local-only MCP servers / ports: {{...}}
