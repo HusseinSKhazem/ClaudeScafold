@@ -5,7 +5,7 @@
 Claude Code forgets everything between sessions. Most fixes for this bloat your context window and slow every request. Claude Scaffold takes the opposite approach: a file-based memory bank with **one hot file**, path-scoped rules, and progressive-disclosure skills — so Claude remembers everything while loading almost nothing.
 
 ```bash
-git clone https://github.com/USER/REPO claude-scaffold
+git clone https://github.com/HusseinSKhazem/ClaudeScafold claude-scaffold
 ./claude-scaffold/install.sh /path/to/your/project
 cd /path/to/your/project && claude
 # inside Claude Code:

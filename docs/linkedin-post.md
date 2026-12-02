@@ -60,6 +60,6 @@ What would you add to it?
 FIRST COMMENT (paste this as a reply to your own post)
 ═══════════════════════════════════════════
 
-Repo: https://github.com/USER/REPO
+Repo: https://github.com/HusseinSKhazem/ClaudeScafold
 
 The README has the full architecture, a "how it works" walkthrough with diagrams, and stack presets for .NET, FastAPI, Node/TS, and React. Run install.sh, then /onboard once, and you're set.

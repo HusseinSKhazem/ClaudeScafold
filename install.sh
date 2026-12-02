@@ -2,11 +2,11 @@
 # Claude Scaffold installer (macOS/Linux/WSL)
 # Usage:
 #   ./install.sh /path/to/project
-#   curl -fsSL https://raw.githubusercontent.com/USER/REPO/main/install.sh | bash -s -- /path/to/project
+#   curl -fsSL https://raw.githubusercontent.com/HusseinSKhazem/ClaudeScafold/main/install.sh | bash -s -- /path/to/project
 set -euo pipefail
 
 TARGET="${1:?Usage: install.sh /path/to/project}"
-REPO_RAW="${SCAFFOLD_REPO:-https://github.com/USER/REPO}"
+REPO_RAW="${SCAFFOLD_REPO:-https://github.com/HusseinSKhazem/ClaudeScafold}"
 
 [ -d "$TARGET" ] || { echo "✗ Target does not exist: $TARGET"; exit 1; }
 
